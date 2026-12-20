@@ -17,7 +17,7 @@
   };
   const page = document.body.dataset.page;
   const NAV = [['#dom', 'Дом', 'a'], ['#sauna', 'Сауна и бассейн', 'b'], ['#ceny', 'Цены', 'c'], ['#otzyvy', 'Отзывы', 'd'], ['#kontakty', 'Контакты', 'e']];
-  const logo = `<a class="logo" href="index.html" aria-label="Дом на Волгоградской — наверх">${I.logo}<div><b>Дом на Волгоградской</b><span>Гостевой дом · Тюмень</span></div></a>`;
+  const logo = `<a class="logo" href="index.html">${I.logo}<div><b>Дом на Волгоградской</b><span>Гостевой дом · Тюмень</span></div></a>`;
 
   document.body.insertAdjacentHTML('afterbegin', `
 <header class="hd"><div class="wrap">${logo}
@@ -34,9 +34,9 @@
   document.body.insertAdjacentHTML('beforeend', `
 <footer class="ft"><div class="wrap"><div class="g">
   <div>${logo}<p style="max-width:330px;margin-top:20px">Большой дом в черте Тюмени для праздников на 25–30 гостей: сауна, тёплый бассейн и мангал во дворе.</p></div>
-  <div><h4>Разделы</h4>${NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
-  <div><h4>Связь</h4><a href="tel:${TEL}">${TEL_H}</a><a href="https://t.me/${TG}" target="_blank" rel="noopener">Telegram @${TG}</a><a href="${MAX}" target="_blank" rel="noopener">Max</a></div>
-  <div><h4>Где мы</h4><a href="#kontakty">Тюмень, Волгоградская улица, 56</a><p style="padding-top:5px">На связи ежедневно 10:00–23:00</p></div>
+  <div><h3>Разделы</h3>${NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</div>
+  <div><h3>Связь</h3><a href="tel:${TEL}">${TEL_H}</a><a href="https://t.me/${TG}" target="_blank" rel="noopener">Telegram @${TG}</a><a href="${MAX}" target="_blank" rel="noopener">Max</a></div>
+  <div><h3>Где мы</h3><a href="#kontakty">Тюмень, Волгоградская улица, 56</a><p style="padding-top:5px">На связи ежедневно 10:00–23:00</p></div>
 </div><div class="cp"><span>© Гостевой дом на Волгоградской, Тюмень</span><a href="${GIS}" target="_blank" rel="noopener" style="display:inline;padding:0">4.8 ★ в 2ГИС · 162 оценки</a></div></div></footer>
 <div class="mbar"><a href="tel:${TEL}">${I.ph}Звонок</a><button data-book>${I.tg}Забронировать</button></div>
 <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="bk-t"><div class="bd" data-close></div><div class="pn">

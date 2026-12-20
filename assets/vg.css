@@ -135,7 +135,7 @@ h2{font-size:clamp(36px,4.6vw,64px)}
 /* подвал */
 .ft{background:var(--wood);color:var(--mut-d);padding:86px 0 36px}
 .ft .g{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.1fr;gap:40px}
-.ft h4{font:600 11.5px/1 var(--bf);letter-spacing:.2em;text-transform:uppercase;color:var(--sun2);margin-bottom:18px}
+.ft h3{font:600 11.5px/1 var(--bf);letter-spacing:.2em;text-transform:uppercase;color:var(--sun2);margin-bottom:18px}
 .ft a{display:block;padding:5px 0;color:var(--tx-d);opacity:.85;overflow-wrap:anywhere}
 .ft a:hover{opacity:1;color:var(--sun2)}
 .ft .cp{margin-top:60px;padding-top:24px;border-top:1px solid var(--line-d);display:flex;justify-content:space-between;gap:20px;font-size:13.5px;flex-wrap:wrap}
